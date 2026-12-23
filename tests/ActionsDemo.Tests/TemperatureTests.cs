@@ -7,6 +7,7 @@ public class TemperatureTests
     [Theory]
     [InlineData(0, 32)]
     [InlineData(100, 212)]
+    [InlineData(100, 999)]
     [InlineData(-40, -40)]
     public void Converts_celsius_to_fahrenheit(double celsius, double expected)
     {
